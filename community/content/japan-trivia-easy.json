@@ -510,5 +510,16 @@
     "Yatai"
   ],
   "correctIndex": 0
+},
+  {
+  "question": "What is the Japanese term for a hot spring?",
+  "difficulty": "easy",
+  "answers": [
+    "Onsen",
+    "Sentou",
+    "Ryokan",
+    "Izakaya"
+  ],
+  "correctIndex": 0
 }
 ]
